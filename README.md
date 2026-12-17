@@ -36,7 +36,6 @@ Senior DevOps and Cloud Infrastructure Engineer with 9+ years of experience runn
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 </details>
 
@@ -81,6 +80,7 @@ Senior DevOps and Cloud Infrastructure Engineer with 9+ years of experience runn
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 </details>
 
@@ -150,7 +150,11 @@ Senior DevOps and Cloud Infrastructure Engineer with 9+ years of experience runn
 
 ## 📫 Let's Connect
 
-I am open to senior DevOps, cloud infrastructure and DevSecOps roles. Reach me on [LinkedIn](https://www.linkedin.com/in/farman-asnsari) or at [fa.asnsari@gmail.com](mailto:fa.asnsari@gmail.com).
+- 📫 Reach me on **fa.asnsari@gmail.com**
+  
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/farman-asnsari" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/farman-asnsari" height="30" width="40" /></a>
+</p>
 
 <div align="center">
 <sub>Thanks for visiting.</sub>
